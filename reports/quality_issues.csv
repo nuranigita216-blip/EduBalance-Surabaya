@@ -1,0 +1,10 @@
+temuan,jumlah_terdampak,tingkat,keterangan
+Delimiter CSV,Seluruh file,Penting,Gunakan sep=';' saat membaca CSV.
+Variasi nama kecamatan,1,Rendah,Gunakan kode kecamatan sebagai kunci standardisasi nama.
+Periode bulanan tidak tersedia,1,Sedang,Juli 2024
+Nilai kosong kolom rasio,251,Sedang,"{'sd_rasio': 2, 'smp_rasio': 2, 'mi_rasio': 47, 'mts_rasio': 200}"
+Nilai non-integer pada kolom jumlah,31,Tinggi,"{'sd_sekolah': 0, 'sd_murid': 31, 'sd_guru': 0, 'smp_sekolah': 0, 'smp_murid': 31, 'smp_guru': 0, 'mi_sekolah': 0, 'mi_murid': 14, 'mi_guru': 0, 'mts_sekolah': 0, 'mts_murid': 1, 'mts_guru': 0}"
+Rasio >100,629,Tinggi,"{'sd_rasio': 186, 'smp_rasio': 184, 'mi_rasio': 157, 'mts_rasio': 102}"
+Duplikat baris identik,0,Rendah,Periksa kembali jika skema kunci berubah.
+Duplikat kode kecamatan-tahun-bulan,0,Rendah,Kombinasi kunci seharusnya unik.
+"Guru nol, murid positif",37,Tinggi,"{'sd': 0, 'smp': 0, 'mi': 36, 'mts': 1}"

@@ -1,0 +1,27 @@
+,Random Forest,XGBoost,Linear Regression
+rasio,0.3923,0.2369,0.0617
+rasio_lag1,0.1709,0.1879,0.0588
+rasio_lag2,0.045,0.0646,0.0134
+guru_per_sekolah,0.033,0.0613,0.0448
+rasio_roll3_mean,0.0372,0.0487,0.0697
+guru,0.0285,0.0484,0.077
+rasio_lag3,0.0403,0.044,0.1347
+murid_per_sekolah,0.0337,0.035,0.1014
+bulan_sin,0.0048,0.0349,0.0156
+bulan,0.0549,0.0336,0.0016
+jenjang_MI,0.0097,0.0306,0.0033
+sekolah,0.0074,0.0264,0.0623
+rasio_roll3_std,0.0431,0.0247,0.0298
+rasio_roll6_mean,0.0162,0.024,0.1926
+murid,0.0348,0.0201,0.0219
+bulan_cos,0.0043,0.0196,0.0131
+rasio_roll6_std,0.0127,0.0164,0.0291
+jenjang_SD,0.0052,0.0134,0.0146
+perubahan_rasio,0.0048,0.0133,0.0142
+selisih_guru,0.0013,0.0108,0.0018
+selisih_murid,0.0025,0.0055,0.0005
+jenjang_SMP,0.0132,0.0,0.0028
+jenjang_MTS,0.0003,0.0,0.0163
+cluster_0,0.0014,0.0,0.0053
+cluster_1,0.0016,0.0,0.0033
+cluster_2,0.0009,0.0,0.0106

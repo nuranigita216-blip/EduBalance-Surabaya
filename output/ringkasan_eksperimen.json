@@ -1,0 +1,206 @@
+{
+  "seed": 42,
+  "dataset": "new-sekolah-murid-guru-dan-rasio-murid-guru-menurut-jenjang-pendidikan-per-kecamatan.csv",
+  "split": {
+    "train_target_maks_tahun": 2024,
+    "validation_tahun": 2025,
+    "test_tahun": 2026,
+    "refit_train_val": true,
+    "horizon_bulan": 6,
+    "target_delta": true,
+    "embargo_label": true,
+    "baris": {
+      "train": 1768,
+      "train_sebelum_embargo": 2104,
+      "validation": 1006,
+      "test": 1001,
+      "pelatihan_ulang": 2662
+    }
+  },
+  "clustering": {
+    "k": 3,
+    "data_sampai": "2024-12-01",
+    "fitur": [
+      "rasio_sd",
+      "rasio_smp",
+      "rasio_mi",
+      "rasio_mts",
+      "rasio_gabungan",
+      "murid_per_sekolah",
+      "cv_rasio"
+    ],
+    "model": [
+      "K-Means",
+      "Agglomerative Clustering"
+    ],
+    "linkage_agglomerative": "ward",
+    "tabel_perbandingan": [
+      {
+        "model": "K-Means",
+        "silhouette": 0.195,
+        "davies_bouldin": 1.4784,
+        "ukuran_cluster_terkecil": 5,
+        "ukuran_cluster": [
+          16,
+          10,
+          5
+        ],
+        "stabilitas_seed_ARI": 1.0,
+        "silhouette_rata2_k3-10": 0.1652,
+        "DB_rata2_k3-10": 1.234,
+        "memenuhi_ukuran_min": true
+      },
+      {
+        "model": "Agglomerative Clustering",
+        "silhouette": 0.2059,
+        "davies_bouldin": 1.434,
+        "ukuran_cluster_terkecil": 5,
+        "ukuran_cluster": [
+          18,
+          8,
+          5
+        ],
+        "stabilitas_seed_ARI": 1.0,
+        "silhouette_rata2_k3-10": 0.1851,
+        "DB_rata2_k3-10": 1.1771,
+        "memenuhi_ukuran_min": true
+      }
+    ],
+    "model_terbaik": "Agglomerative Clustering",
+    "kandidat": [
+      "Agglomerative Clustering",
+      "K-Means"
+    ]
+  },
+  "predictive": {
+    "model": [
+      "Linear Regression",
+      "Random Forest",
+      "XGBoost"
+    ],
+    "fitur_prediktor": [
+      "sekolah",
+      "murid",
+      "guru",
+      "rasio",
+      "rasio_lag1",
+      "rasio_lag2",
+      "rasio_lag3",
+      "perubahan_rasio",
+      "selisih_murid",
+      "selisih_guru",
+      "rasio_roll3_mean",
+      "rasio_roll3_std",
+      "rasio_roll6_mean",
+      "rasio_roll6_std",
+      "murid_per_sekolah",
+      "guru_per_sekolah",
+      "bulan",
+      "bulan_sin",
+      "bulan_cos",
+      "jenjang_SD",
+      "jenjang_SMP",
+      "jenjang_MI",
+      "jenjang_MTS",
+      "cluster_0",
+      "cluster_1",
+      "cluster_2"
+    ],
+    "hyperparameter_terbaik": {
+      "Random Forest": {
+        "n_estimators": 600,
+        "min_samples_split": 2,
+        "min_samples_leaf": 8,
+        "max_features": 1.0,
+        "max_depth": 8
+      },
+      "XGBoost": {
+        "subsample": 0.7,
+        "reg_lambda": 10,
+        "n_estimators": 200,
+        "min_child_weight": 5,
+        "max_depth": 3,
+        "learning_rate": 0.01,
+        "colsample_bytree": 0.8
+      },
+      "Linear Regression": "tanpa hyperparameter"
+    },
+    "n_iter_tuning": 50,
+    "metrik": [
+      {
+        "model": "Linear Regression",
+        "split": "test",
+        "MAE": 0.9691360688,
+        "RMSE": 1.4476040762,
+        "R2": 0.8854640119,
+        "sMAPE (%)": 8.6024726102
+      },
+      {
+        "model": "Random Forest",
+        "split": "test",
+        "MAE": 0.6959731514,
+        "RMSE": 1.1301855956,
+        "R2": 0.9301860987,
+        "sMAPE (%)": 5.6193569995
+      },
+      {
+        "model": "XGBoost",
+        "split": "test",
+        "MAE": 0.6717204955,
+        "RMSE": 1.0284799536,
+        "R2": 0.9421858647,
+        "sMAPE (%)": 5.5105848269
+      },
+      {
+        "model": "Linear Regression",
+        "split": "validation",
+        "MAE": 2.6794657652,
+        "RMSE": 3.7656153911,
+        "R2": 0.1876622204,
+        "sMAPE (%)": 16.5976136298
+      },
+      {
+        "model": "Random Forest",
+        "split": "validation",
+        "MAE": 2.2165904419,
+        "RMSE": 3.2866053859,
+        "R2": 0.3811863912,
+        "sMAPE (%)": 12.7216013199
+      },
+      {
+        "model": "XGBoost",
+        "split": "validation",
+        "MAE": 2.159098011,
+        "RMSE": 3.4233560323,
+        "R2": 0.3286192763,
+        "sMAPE (%)": 12.1179959364
+      }
+    ],
+    "model_terbaik": "XGBoost",
+    "kandidat": [
+      "XGBoost",
+      "Random Forest"
+    ]
+  },
+  "seleksi_akhir": [
+    {
+      "kelompok": "Clustering",
+      "model": "Agglomerative Clustering"
+    },
+    {
+      "kelompok": "Predictive",
+      "model": "XGBoost"
+    },
+    {
+      "kelompok": "Clustering",
+      "model": "K-Means"
+    }
+  ],
+  "versi": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

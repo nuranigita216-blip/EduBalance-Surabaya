@@ -1,0 +1,24 @@
+kategori,temuan,jumlah,aturan_cleaning,status
+Missing value,Sel kosong (NaN) pada seluruh kolom,251,"C2, C3, C6, C7",ADA MASALAH
+Missing value,"Sel berisi placeholder teks (-, NA, ...)",0,"C2, C6 (perlu dicek manual)",bersih
+Missing value,Sel kosong di kolom identitas,0,Perbaiki di sumber,bersih
+Duplikat,Baris identik penuh (berlebih),0,C1,bersih
+Duplikat,Baris berlebih berkunci kecamatan+periode sama,0,C1,bersih
+Duplikat,  - di antaranya grup dengan nilai berbeda,0,C1 (keep last),bersih
+Nilai nol,Sel bernilai nol (sekolah/murid/guru/rasio),2426,C2,ADA MASALAH
+Nilai nol,Seri kecamatan x jenjang selalu nol (jenjang tidak ada),11,C2,ADA MASALAH
+Nilai nol,Seri dengan nol hanya di sebagian bulan,26,"C2, C3, C6",ADA MASALAH
+Nilai negatif,Sel bernilai negatif,0,Perbaiki di sumber,bersih
+Format periode,Baris dengan nama bulan tidak dikenali,0,S3,bersih
+Format periode,Baris dengan spasi di tepi nama bulan,0,S3,bersih
+Format periode,Gaya huruf periode beragam (1 = ya),0,S3,bersih
+Format periode,Baris dengan tahun tidak valid,0,Perbaiki di sumber,bersih
+Format periode,Bulan hilang di rentang data,1,C3,ADA MASALAH
+Format periode,Bulan dengan jumlah kecamatan tidak lengkap,0,C3,bersih
+Nama kecamatan,Varian penulisan untuk kecamatan yang sama,2,S2 (KOREKSI_NAMA),ADA MASALAH
+Nama kecamatan,Nama dengan spasi tepi/ganda,0,S2,bersih
+Nama kecamatan,Pasangan nama mirip (verifikasi manual),0,S2,bersih
+Nama kecamatan,Kode<->nama yang tidak 1:1,0,S2 + validasi 2.3.3,bersih
+Nama kecamatan,Selisih jumlah kode kecamatan vs 31,0,Cek kelengkapan,bersih
+Tambahan: rasio,Rasio sumber tidak cocok dengan murid/guru,753,R1-R3,ADA MASALAH
+Tambahan: format,Nilai murid pecahan (pemisah ribuan),77,S5,ADA MASALAH

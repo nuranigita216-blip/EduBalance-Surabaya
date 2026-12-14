@@ -1,0 +1,6 @@
+streamlit==1.65.0
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+plotly>=5.20,<7.0
+folium>=0.16,<1.0
+streamlit-folium>=0.20,<1.0

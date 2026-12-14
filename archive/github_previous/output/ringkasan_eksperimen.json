@@ -1,0 +1,151 @@
+{
+  "seed": 42,
+  "dataset": "new-sekolah-murid-guru-dan-rasio-murid-guru-menurut-jenjang-pendidikan-per-kecamatan.csv",
+  "split": {
+    "train_target_maks_tahun": 2024,
+    "validation_tahun": 2025,
+    "test_tahun": 2026,
+    "refit_train_val": true,
+    "horizon_bulan": 6,
+    "baris": {
+      "train": 2104,
+      "validation": 1006,
+      "test": 1001
+    }
+  },
+  "kmeans": {
+    "k": 3,
+    "silhouette": 0.1949891254692223,
+    "fitur": [
+      "rasio_sd",
+      "rasio_smp",
+      "rasio_mi",
+      "rasio_mts",
+      "rasio_gabungan",
+      "murid_per_sekolah",
+      "cv_rasio"
+    ],
+    "data_sampai": "2024-12-01"
+  },
+  "fitur_prediktor": [
+    "sekolah",
+    "murid",
+    "guru",
+    "rasio",
+    "rasio_lag1",
+    "rasio_lag2",
+    "rasio_lag3",
+    "perubahan_rasio",
+    "selisih_murid",
+    "selisih_guru",
+    "rasio_roll3_mean",
+    "rasio_roll3_std",
+    "rasio_roll6_mean",
+    "rasio_roll6_std",
+    "murid_per_sekolah",
+    "guru_per_sekolah",
+    "bulan",
+    "bulan_sin",
+    "bulan_cos",
+    "jenjang_SD",
+    "jenjang_SMP",
+    "jenjang_MI",
+    "jenjang_MTS",
+    "cluster_0",
+    "cluster_1",
+    "cluster_2"
+  ],
+  "hyperparameter_terbaik": {
+    "Random Forest": {
+      "n_estimators": 600,
+      "min_samples_split": 5,
+      "min_samples_leaf": 8,
+      "max_features": 1.0,
+      "max_depth": 16
+    },
+    "XGBoost": {
+      "subsample": 0.7,
+      "reg_lambda": 10,
+      "n_estimators": 200,
+      "min_child_weight": 5,
+      "max_depth": 3,
+      "learning_rate": 0.01,
+      "colsample_bytree": 0.8
+    }
+  },
+  "n_iter_tuning": 50,
+  "metrik": [
+    {
+      "model": "Baseline persistensi",
+      "split": "test",
+      "MAE": 0.5915102632,
+      "RMSE": 1.0387662988,
+      "R2": 0.9410236251,
+      "sMAPE (%)": 4.8937524857
+    },
+    {
+      "model": "Baseline rata-rata jenjang",
+      "split": "test",
+      "MAE": 4.0180651389,
+      "RMSE": 4.7006062852,
+      "R2": -0.2076751385,
+      "sMAPE (%)": 26.1482107628
+    },
+    {
+      "model": "Random Forest",
+      "split": "test",
+      "MAE": 0.6780791444,
+      "RMSE": 1.0772961521,
+      "R2": 0.9365673888,
+      "sMAPE (%)": 5.4270272739
+    },
+    {
+      "model": "XGBoost",
+      "split": "test",
+      "MAE": 0.9010394389,
+      "RMSE": 1.3576481693,
+      "R2": 0.8992565432,
+      "sMAPE (%)": 7.5234488418
+    },
+    {
+      "model": "Baseline persistensi",
+      "split": "validation",
+      "MAE": 2.0574432417,
+      "RMSE": 3.4695381564,
+      "R2": 0.3103828286,
+      "sMAPE (%)": 11.4142489624
+    },
+    {
+      "model": "Baseline rata-rata jenjang",
+      "split": "validation",
+      "MAE": 4.0030642935,
+      "RMSE": 4.6520989467,
+      "R2": -0.2398313607,
+      "sMAPE (%)": 25.5884197111
+    },
+    {
+      "model": "Random Forest",
+      "split": "validation",
+      "MAE": 2.2720324203,
+      "RMSE": 3.3883234661,
+      "R2": 0.3422899806,
+      "sMAPE (%)": 13.0169102869
+    },
+    {
+      "model": "XGBoost",
+      "split": "validation",
+      "MAE": 2.2695415048,
+      "RMSE": 3.0535960738,
+      "R2": 0.4658196505,
+      "sMAPE (%)": 14.2988693696
+    }
+  ],
+  "model_terbaik_test": "Random Forest",
+  "versi": {
+    "python": "3.12.10",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

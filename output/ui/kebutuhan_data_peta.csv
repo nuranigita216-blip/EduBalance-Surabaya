@@ -1,0 +1,8 @@
+komponen,syarat,prioritas
+Cakupan,31 kecamatan Kota Surabaya,Wajib
+Geometri,Polygon atau MultiPolygon per kecamatan,Wajib
+Nama kunci,WADMKC pada GeoJSON ↔ kecamatan pada CSV,Wajib untuk GeoJSON saat ini
+Kode wilayah,KDCBPS bila tersedia; pada GeoJSON saat ini kosong sehingga tidak dipakai,Opsional / diperiksa
+CRS,Koordinat geografis WGS84/EPSG:4326,Wajib untuk peta web
+Validasi,"31 fitur, 31 nama unik, 31/31 cocok, geometri valid",Wajib
+Metadata,"Sumber, URL, tanggal/versi, atribusi dan ketentuan pemakaian",Wajib

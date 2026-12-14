@@ -1,0 +1,26 @@
+kolom,tipe_data,jumlah_nilai_kosong,persentase_kosong,jumlah_nilai_unik,contoh_nilai
+kode_provinsi,int64,0,0.0,1,35
+nama_provinsi,object,0,0.0,1,JAWA TIMUR
+kode_kota,int64,0,0.0,1,3578
+nama_kota,object,0,0.0,1,KOTA SURABAYA
+kode_kecamatan_kemendagri,int64,0,0.0,31,357801 | 357823 | 357822
+kode_kecamatan_bps,int64,0,0.0,31,3578010 | 3578020 | 3578030
+kecamatan,object,0,0.0,32,KARANG PILANG | JAMBANGAN | GAYUNGAN
+sd_sekolah,int64,0,0.0,30,12 | 7 | 14
+sd_murid,float64,0,0.0,1355,5063.0 | 2857.0 | 5246.0
+sd_guru,int64,0,0.0,456,235 | 151 | 328
+sd_rasio,float64,2,0.11,918,2154.0 | 1892.0 | 1599.0
+smp_sekolah,int64,0,0.0,19,9 | 7 | 5
+smp_murid,float64,0,0.0,1146,2905.0 | 3522.0 | 1887.0
+smp_guru,int64,0,0.0,296,154 | 199 | 116
+smp_rasio,float64,2,0.11,997,1886.0 | 177.0 | 1627.0
+mi_sekolah,int64,0,0.0,16,3 | 5 | 1
+mi_murid,float64,0,0.0,810,985.0 | 1924.0 | 133.0
+mi_guru,int64,0,0.0,170,56 | 114 | 13
+mi_rasio,float64,47,2.66,807,1759.0 | 1688.0 | 1023.0
+mts_sekolah,int64,0,0.0,9,0 | 1 | 2
+mts_murid,float64,0,0.0,399,0.0 | 115.0 | 209.0
+mts_guru,int64,0,0.0,84,0 | 10 | 20
+mts_rasio,float64,200,11.32,515,0.0 | 115.0 | 1045.0
+periode,object,0,0.0,12,Januari | Februari | Maret
+tahun,int64,0,0.0,5,2022 | 2023 | 2024

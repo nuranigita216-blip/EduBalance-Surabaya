@@ -1,0 +1,27 @@
+fitur,Random Forest,XGBoost
+rasio_lag1,0.0097,0.2424
+rasio,0.8832,0.203
+rasio_roll3_mean,0.0037,0.1174
+cluster_2,0.0003,0.0657
+rasio_lag2,0.0032,0.0471
+rasio_roll6_mean,0.0057,0.0406
+murid_per_sekolah,0.0266,0.0396
+cluster_1,0.0005,0.0295
+bulan_cos,0.0009,0.028
+rasio_roll3_std,0.0052,0.0267
+bulan,0.007,0.0251
+guru,0.0194,0.0237
+murid,0.0093,0.0224
+jenjang_SD,0.0013,0.0184
+bulan_sin,0.0009,0.0161
+selisih_guru,0.0004,0.0095
+rasio_lag3,0.0034,0.0093
+guru_per_sekolah,0.0061,0.0092
+rasio_roll6_std,0.004,0.0078
+cluster_0,0.0011,0.0075
+sekolah,0.0024,0.0053
+perubahan_rasio,0.0011,0.0048
+jenjang_MTS,0.0002,0.001
+selisih_murid,0.0008,0.0
+jenjang_MI,0.0017,0.0
+jenjang_SMP,0.0015,0.0

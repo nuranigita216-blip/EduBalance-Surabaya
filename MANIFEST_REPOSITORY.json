@@ -1,0 +1,517 @@
+[
+  {
+    "path": ".gitignore",
+    "size_bytes": 100,
+    "sha256": "554e79c383ace002dfffd04869988184f8526f52297c3cb910a411108e064004"
+  },
+  {
+    "path": "AUDIT_PENGGABUNGAN.md",
+    "size_bytes": 2913,
+    "sha256": "644296c92bce05600e13c5367d5977778e99a863fbb7f540b218740c476115cb"
+  },
+  {
+    "path": "Edubalance_Final_2.ipynb",
+    "size_bytes": 3398903,
+    "sha256": "d1608b6ddad8f0a5e4781c9732464e3432fa9533860c379ae4b15dca730bed36"
+  },
+  {
+    "path": "PANDUAN_GITHUB_STREAMLIT.md",
+    "size_bytes": 3636,
+    "sha256": "94b3f06df208156a475adc747163350c4852097f77ec1e902da9b77ba27e32f1"
+  },
+  {
+    "path": "README.md",
+    "size_bytes": 4713,
+    "sha256": "e1b668df0f8c2fca7534d09137d6cb12ed6d6e57b16b9a45c9fabfa3c083f20e"
+  },
+  {
+    "path": "README_STUPEN2.md",
+    "size_bytes": 3179,
+    "sha256": "e71be58f67a88c1b9a9120e99930fd14963594402c5aefda50beba821dd8aeff"
+  },
+  {
+    "path": "app.py",
+    "size_bytes": 54542,
+    "sha256": "4aaaf8007f3a71dbceb8293cdf73f90315b79c91f3ca5e4e7a30798cf4819438"
+  },
+  {
+    "path": "archive/github_previous/ARSIP.md",
+    "size_bytes": 234,
+    "sha256": "cc9279ffdaa8b98c3a4f5fa0a2d8df3d48b120145c7312aed5281cfd0905b2dc"
+  },
+  {
+    "path": "archive/github_previous/app.py",
+    "size_bytes": 44253,
+    "sha256": "64414eb5f6217fe1fcba47eefc76a9840a3b4d87f8f3927fa3e87e698e1d5698"
+  },
+  {
+    "path": "archive/github_previous/manifest.json",
+    "size_bytes": 5918,
+    "sha256": "73d584cc1ee8247e867b55794f7b49faeb3cbaf165e6235306cb37e79d346aed"
+  },
+  {
+    "path": "archive/github_previous/notebooks/CAPSTONE_EDUBALANCE.ipynb",
+    "size_bytes": 1698709,
+    "sha256": "20b94e6355ba8239ca98c0b6ca8075b4296a64f03421a9a46f560a8a8d65aeae"
+  },
+  {
+    "path": "archive/github_previous/notebooks/EduBalance_Surabaya.ipynb",
+    "size_bytes": 2952491,
+    "sha256": "ee04a96bda135180bd61ed5b405c688ae2b5d659d45fc5882806c98c2196912f"
+  },
+  {
+    "path": "archive/github_previous/output/clustering/evaluasi_clustering.csv",
+    "size_bytes": 268,
+    "sha256": "f57ccd1094cea232f9cef3209bdd6256e6060d6ea1e851c2e22ee7503e1fd354"
+  },
+  {
+    "path": "archive/github_previous/output/clustering/hasil_clustering.csv",
+    "size_bytes": 5053,
+    "sha256": "9954458a196b8f1952fe79fcf18789831278879dd8a169eef8f6f73402b989a6"
+  },
+  {
+    "path": "archive/github_previous/output/clustering/kmeans_skor_k.csv",
+    "size_bytes": 255,
+    "sha256": "09598ee679f684444058a2a9414b83039792f008527f2a8106c67da59205815b"
+  },
+  {
+    "path": "archive/github_previous/output/clustering/profil_cluster.csv",
+    "size_bytes": 283,
+    "sha256": "9810f1c0619d7e837521548b71254cc0ec706069ac477d95e194f8e5666bc595"
+  },
+  {
+    "path": "archive/github_previous/output/data/dataset_fitur_prediksi.csv",
+    "size_bytes": 1487771,
+    "sha256": "95cae58306b6ff0c3491f4217c7a4b9eb28a06811cd61aaece4fd5da371c976b"
+  },
+  {
+    "path": "archive/github_previous/output/figures/eda_hubungan_variabel.png",
+    "size_bytes": 148878,
+    "sha256": "955cc5e9fc8d0146895b50494be97002540e11d05df442b1e9e1b1af5a5799da"
+  },
+  {
+    "path": "archive/github_previous/output/figures/evaluasi_aktual_vs_prediksi.png",
+    "size_bytes": 261830,
+    "sha256": "60ad88f969f57fb299b3de80c9d4144c43b64606bf18088547de5658e8165023"
+  },
+  {
+    "path": "archive/github_previous/output/figures/evaluasi_analisis_residual.png",
+    "size_bytes": 450682,
+    "sha256": "9de4be6515c421e95c2dc0db5c421da9ac6941d04edf54a96db4ae7bfb81d3df"
+  },
+  {
+    "path": "archive/github_previous/output/figures/evaluasi_fitur_penting.png",
+    "size_bytes": 103455,
+    "sha256": "74330aec9a3077e12e0e1d8d258ee2273726fa301885a1bf51994a2707c20e93"
+  },
+  {
+    "path": "archive/github_previous/output/figures/evaluasi_perbandingan_metrik.png",
+    "size_bytes": 125420,
+    "sha256": "69ae8faa3cff967cc444a3b0d61ca2f10613a7317614d385ea8ae9728400021f"
+  },
+  {
+    "path": "archive/github_previous/output/figures/pca_cluster_kecamatan.png",
+    "size_bytes": 112684,
+    "sha256": "55298f7e99bc81a3c5d6b7e2461cd25aa7d9b36f71e315bc57bc735052e9cf6b"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/evaluasi_model.csv",
+    "size_bytes": 830,
+    "sha256": "f2097c3b328d474e2db8ee134c3a075d2043594ca6b105c5c73d1b33835312e0"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/feature_importance.csv",
+    "size_bytes": 682,
+    "sha256": "9db56da965f25ee1a13191458b0141a2d999624687e1e6ef0a54d05712a52100"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/hasil_prediksi.csv",
+    "size_bytes": 484421,
+    "sha256": "e4e2bf2d077e6663b401e8ab0372ca673e4cc24fbd47ba6a8287c431ce4a85e4"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/metrik_per_cluster.csv",
+    "size_bytes": 766,
+    "sha256": "a07fe20d2d5751447860267310216b4297d3531300ad0e38162d4de09d1a2566"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/metrik_per_jenjang.csv",
+    "size_bytes": 1048,
+    "sha256": "e13a4ad90d25e5d4ff8c4a55df448bd893baf21b0cc33a13e62636d9b8c1c563"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/tuning_random_forest.csv",
+    "size_bytes": 4738,
+    "sha256": "79fbb38faf08dee11d28bd86296c903b1a6b1e8ac8cffe030c925bf837d45cd2"
+  },
+  {
+    "path": "archive/github_previous/output/predictions/tuning_xgboost.csv",
+    "size_bytes": 5143,
+    "sha256": "d8f6a4e1b262c0ece41ad77329a356f01aa78d514814f3126531ebb406553f7a"
+  },
+  {
+    "path": "archive/github_previous/output/ringkasan_eksperimen.json",
+    "size_bytes": 3280,
+    "sha256": "77e4599ce663781b0bb04f8687e09a544a35ef07cd01d6fbc247d175d34a63d6"
+  },
+  {
+    "path": "data/geospatial/SUMBER_PETA.md",
+    "size_bytes": 1652,
+    "sha256": "62f60b19fb036a52a611e47859971ea1b9a4a376c47bf8b430f496af34b9ad6b"
+  },
+  {
+    "path": "data/geospatial/surabaya_kecamatan.geojson",
+    "size_bytes": 514363,
+    "sha256": "633a3f1ee062d007d19f095c749d7151aa5cede56c46fd0c9f7e19f97a3db6a1"
+  },
+  {
+    "path": "data/raw/new-sekolah-murid-guru-dan-rasio-murid-guru-menurut-jenjang-pendidikan-per-kecamatan.csv",
+    "size_bytes": 233264,
+    "sha256": "0a2a10c2173cca0a286f58eeca553b8bf6c2d690f722909afae7faa8ea64b5ab"
+  },
+  {
+    "path": "new-sekolah-murid-guru-dan-rasio-murid-guru-menurut-jenjang-pendidikan-per-kecamatan.csv",
+    "size_bytes": 233264,
+    "sha256": "0a2a10c2173cca0a286f58eeca553b8bf6c2d690f722909afae7faa8ea64b5ab"
+  },
+  {
+    "path": "notebooks/EDUBALANCE_DESAIN_UI.ipynb",
+    "size_bytes": 878465,
+    "sha256": "9a126284e2e29e70c381ba58580dbbed1ddf32826f8f516115a562d62c804856"
+  },
+  {
+    "path": "output/app_data/long_edubalance.csv",
+    "size_bytes": 564189,
+    "sha256": "df84984ae047a87d423f9565eaae1af29db9d28e3ab0b49f51d88ec1173cf713"
+  },
+  {
+    "path": "output/app_data/metadata.json",
+    "size_bytes": 481,
+    "sha256": "51f5cb2b9d6e7090bd85a3e7138a90d293917ad8c020b2057060822ee63fba46"
+  },
+  {
+    "path": "output/audit/1_missing_value.csv",
+    "size_bytes": 20455,
+    "sha256": "3052b10b23fdfaf56d8df7d6a8f15fd5fd4b55583ebbb1b1a0b76e3c7194bcdf"
+  },
+  {
+    "path": "output/audit/2_duplikat.csv",
+    "size_bytes": 78,
+    "sha256": "55a31aebcfbbee9411dbb3e5660c3ed9fb70d1a55d77bd1993b7219ce2690c92"
+  },
+  {
+    "path": "output/audit/3_nilai_nol.csv",
+    "size_bytes": 2353,
+    "sha256": "de244a35abbc12e5574d71cfb2909d1e3a963a8f8a235998cd6fab3d27285e58"
+  },
+  {
+    "path": "output/audit/4_format_periode.csv",
+    "size_bytes": 46,
+    "sha256": "c8a8456e0adabdb7e92192213d47d73fe6a2031c785c3fab2bcba60e8525440d"
+  },
+  {
+    "path": "output/audit/4b_periode_hilang.csv",
+    "size_bytes": 65,
+    "sha256": "becbf1ac18142ac3dda943637289ef9861e9e7342d285debc3376680479eefa3"
+  },
+  {
+    "path": "output/audit/5_nama_kecamatan.csv",
+    "size_bytes": 1498,
+    "sha256": "3d890da67f6ef3ac0910257fe87b3a620aa76130211bc355468f73a631137bab"
+  },
+  {
+    "path": "output/audit/5b_nama_mirip.csv",
+    "size_bytes": 25,
+    "sha256": "5dab253d72d011cb7385c23cc374c6904b2366b7d6aea97cffd6378ce57b730b"
+  },
+  {
+    "path": "output/audit/ringkasan_temuan.csv",
+    "size_bytes": 1729,
+    "sha256": "3e296d7c0d79bc54fbb8be0a2bc2021af73dd861ac22ef4c58f770fba2da4307"
+  },
+  {
+    "path": "output/data/data_bersih_long.csv",
+    "size_bytes": 518552,
+    "sha256": "3cc0a707a0990e4ad1612dc32dc295fa80bb8b8b2310a3e3cd07adbca76b5039"
+  },
+  {
+    "path": "output/data/dataset_fitur_prediksi.csv",
+    "size_bytes": 1487771,
+    "sha256": "90dd194308b7046cec3073a91b374b72fee3cd34d8534e759f690a9627ca590e"
+  },
+  {
+    "path": "output/data/hasil_clustering_kecamatan.csv",
+    "size_bytes": 5151,
+    "sha256": "7f0b66372d989e170bcdcb55541031be8995ae1578ffb607e5a08c585a31a42f"
+  },
+  {
+    "path": "output/data/hasil_clustering_kmeans_agglomerative.csv",
+    "size_bytes": 734,
+    "sha256": "6e2c61f890cd22f997de1770a2cea3e835be50cfa67af82ba1980d781659b31c"
+  },
+  {
+    "path": "output/data/hasil_prediksi_test.csv",
+    "size_bytes": 177488,
+    "sha256": "a39349c18d8d44a32d542f4e75b73df1653474495472157b33183c85e46340b8"
+  },
+  {
+    "path": "output/figures/agglomerative_dendrogram.png",
+    "size_bytes": 76894,
+    "sha256": "3168ac6b90ab549103bc084240f8882c71082c817a097efd5812e51aac542f59"
+  },
+  {
+    "path": "output/figures/clustering_kmeans_vs_agglomerative.png",
+    "size_bytes": 129381,
+    "sha256": "d6ae96a3e21d10b578400aef5fd73b6bccfc9a5ead847770727838f019d03316"
+  },
+  {
+    "path": "output/figures/eda_boxplot_sekolah_murid_guru.png",
+    "size_bytes": 47603,
+    "sha256": "f47b3cf721ddf31eae7572a86064c6ab58c6284d2e82bcbff349d201f9ea92c7"
+  },
+  {
+    "path": "output/figures/eda_distribusi_rasio.png",
+    "size_bytes": 121640,
+    "sha256": "8a8cb6a3548d270ab60506ce6f6fb6eb6e95799be9a3f03d3be4afda822568ff"
+  },
+  {
+    "path": "output/figures/eda_heatmap_kecamatan_jenjang.png",
+    "size_bytes": 241025,
+    "sha256": "4b5070f20d020f52200443107f82ecea17a863791c63701087766e3df4620350"
+  },
+  {
+    "path": "output/figures/eda_histogram_sekolah_murid_guru.png",
+    "size_bytes": 97625,
+    "sha256": "ed41e952864e512e2bbaa31dfef475539f7c28cef1ee616247ee47eb307ab4f8"
+  },
+  {
+    "path": "output/figures/eda_hubungan_variabel.png",
+    "size_bytes": 149103,
+    "sha256": "22b312fb8fcf55a37673ab0fb73f3020560f6d43fb112e4a131dc11158cc537f"
+  },
+  {
+    "path": "output/figures/eda_ketimpangan_gini_cv.png",
+    "size_bytes": 141457,
+    "sha256": "0df252cea10a80880df3ec08e3f381311b4a4818279baae779f25fb9f84e450b"
+  },
+  {
+    "path": "output/figures/eda_peringkat_kecamatan.png",
+    "size_bytes": 98820,
+    "sha256": "36ce6c95e23d44192f1961fba195f984f65f0eb136178ce581a5d149ea3f79cf"
+  },
+  {
+    "path": "output/figures/eda_perubahan_tahun_bulan.png",
+    "size_bytes": 131427,
+    "sha256": "4a59ba2ae80b46dbcf462f8d711c00c6047c14d46ba0ed24e886f092bfea93e6"
+  },
+  {
+    "path": "output/figures/eda_tren_rasio.png",
+    "size_bytes": 117351,
+    "sha256": "845d90b6ad2f9d54f6662fdda7dda47e50ff7e3f6bb72086be1d4405010f2352"
+  },
+  {
+    "path": "output/figures/evaluasi_aktual_vs_prediksi.png",
+    "size_bytes": 392802,
+    "sha256": "9aba7e040a4ebf9103636efafdd639a0b554e9f0554264a152b6e93851f4ae22"
+  },
+  {
+    "path": "output/figures/evaluasi_analisis_residual.png",
+    "size_bytes": 544787,
+    "sha256": "e00faf28b1534e68a094c206d445d54c93eeebd12f2b2cc8950224b13bf3fcce"
+  },
+  {
+    "path": "output/figures/evaluasi_fitur_penting.png",
+    "size_bytes": 160299,
+    "sha256": "22c83be47e4d1a75e2bb8330745bf311930f775f701fd1c1023ea19a8feb081f"
+  },
+  {
+    "path": "output/figures/evaluasi_perbandingan_metrik.png",
+    "size_bytes": 76380,
+    "sha256": "4699ca0e2b63acb7732bc5e00a63963731de4ee6e502961180eb2d5be91088ca"
+  },
+  {
+    "path": "output/figures/kmeans_elbow_silhouette.png",
+    "size_bytes": 110013,
+    "sha256": "07b57719ecd04de027ce2235b9e8e761a573bd20ad36ce9ffce2b73b7f1c50f5"
+  },
+  {
+    "path": "output/figures/kmeans_visualisasi_cluster.png",
+    "size_bytes": 174562,
+    "sha256": "c0d5c137d34a0223b1cad124c5ab8ac0aaf12f380f038a00f4224f318cf6b35f"
+  },
+  {
+    "path": "output/models/agglomerative_kecamatan.joblib",
+    "size_bytes": 2538,
+    "sha256": "9887c9b07da54783e1548843f6873d8962db8909a3ff86118d4ab8ce46678f01"
+  },
+  {
+    "path": "output/models/kmeans_kecamatan.joblib",
+    "size_bytes": 2133,
+    "sha256": "9d086a6f7fadbbc8ca5ccbbdc4e644f098ba52cc21905d6bee2290f8e41544e3"
+  },
+  {
+    "path": "output/models/linear_regression.joblib",
+    "size_bytes": 2689,
+    "sha256": "593fccd6516395757521bb90a179b005d0b58a28c40b9f9171d3681f170ba0df"
+  },
+  {
+    "path": "output/models/random_forest.joblib",
+    "size_bytes": 5011537,
+    "sha256": "fe11f2d56a74f3870ab4f4481be5f825253fd106b9ba25f79f52040305b6d0fb"
+  },
+  {
+    "path": "output/models/xgboost.joblib",
+    "size_bytes": 206090,
+    "sha256": "6a80d802fc7ef48b40621eaac5a0770f6792b9d21a038bfee3e3e29f510a0126"
+  },
+  {
+    "path": "output/ringkasan_eksperimen.json",
+    "size_bytes": 4856,
+    "sha256": "ea817b91ea0a1d4ab4de6f5c8fc25879bb6459b85eab6fbacb3f7e957c5985de"
+  },
+  {
+    "path": "output/tables/clustering_skor_per_k.csv",
+    "size_bytes": 1545,
+    "sha256": "6c88fa1292f75868889721c4844b7c0e816a8fa3e05f8d1839de8845bf7a2f81"
+  },
+  {
+    "path": "output/tables/feature_importance.csv",
+    "size_bytes": 897,
+    "sha256": "225926b5fe0c2acf868050ca7f78aee8cf31d20ab8bd6b67030f15a6c1321e4d"
+  },
+  {
+    "path": "output/tables/kmeans_skor_k.csv",
+    "size_bytes": 265,
+    "sha256": "9ace62f244e5e5d759e0be402fb2741ea1237d59a5222ba520fb99e88f392f6d"
+  },
+  {
+    "path": "output/tables/metrik_evaluasi.csv",
+    "size_bytes": 620,
+    "sha256": "59b7d7b8aa0e9c22fc6e07121fbba48b6a2349aba29876a3f4311a7bc477b2b5"
+  },
+  {
+    "path": "output/tables/metrik_per_cluster.csv",
+    "size_bytes": 545,
+    "sha256": "5791e0bf2c1575ec59db1d22395dc6aed223b7ae5eee6a9bc8268010304dd696"
+  },
+  {
+    "path": "output/tables/metrik_per_jenjang.csv",
+    "size_bytes": 742,
+    "sha256": "2c5c13b64a08295ed6728467e0be020a8a3514640128f59fa7b94c05abadc73d"
+  },
+  {
+    "path": "output/tables/profil_cluster.csv",
+    "size_bytes": 287,
+    "sha256": "95c5ebbe45a1d6cfa9848f444fdd6acd45da092f2528b352c1966d60d1f6ea16"
+  },
+  {
+    "path": "output/tables/seleksi_model_final.csv",
+    "size_bytes": 947,
+    "sha256": "34c0b24f6bcf87e1e3c6edf935597ae961710a9c1efdfab9666039082996c22d"
+  },
+  {
+    "path": "output/tables/tabel_perbandingan_clustering.csv",
+    "size_bytes": 287,
+    "sha256": "8c68a937da07c25f7f74cad74d769a94ed209fc7496184a734ab0878ec6ef833"
+  },
+  {
+    "path": "output/tables/tabel_perbandingan_predictive.csv",
+    "size_bytes": 399,
+    "sha256": "d08c6364c407c2dd51a6b21d8cfd0763b39ebf3ed36294295805e19d0b0141ed"
+  },
+  {
+    "path": "output/tables/tuning_random_forest.csv",
+    "size_bytes": 4742,
+    "sha256": "66c8fc802225b44f9443090ecac2a998f210a36a28492fa3b9346d356ae507e7"
+  },
+  {
+    "path": "output/tables/tuning_xgboost.csv",
+    "size_bytes": 5134,
+    "sha256": "51975df3601b109fe6497d2acfeec6a96a030d20e3afccd7124d321a6f75a51c"
+  },
+  {
+    "path": "output/ui/daftar_grafik.csv",
+    "size_bytes": 1990,
+    "sha256": "d237ed7515a51ebe6c1f37f087341970061acdfd5161cd0216fb383c98717321"
+  },
+  {
+    "path": "output/ui/fallback_visualisasi_tanpa_peta.png",
+    "size_bytes": 457357,
+    "sha256": "80e73c523d2eebe6b5aaec969b4465135109698e3ba7d736169158bc399a4b2d"
+  },
+  {
+    "path": "output/ui/kebutuhan_data_peta.csv",
+    "size_bytes": 521,
+    "sha256": "3380d553aec19982af412f631e89717a502b60769d4bee9d1fd091e3a2d4ba22"
+  },
+  {
+    "path": "output/ui/peta_preview_tanpa_tile.png",
+    "size_bytes": 197045,
+    "sha256": "deb89b5aaebba6f355a2588194d115ab2161deb44d18e1500d0f60cdabf09448"
+  },
+  {
+    "path": "output/ui/rancangan_halaman.csv",
+    "size_bytes": 985,
+    "sha256": "87c9af2d35762aeae39d9c8e4754883d6c1cfd16a66918a8a7e99b5978af4a01"
+  },
+  {
+    "path": "output/ui/rencana_filter.csv",
+    "size_bytes": 1675,
+    "sha256": "513f6e7ddfb42362338e71f01ac4121c0258e09b316c00161e3e766ec9cd6669"
+  },
+  {
+    "path": "output/ui/status_validasi_peta.csv",
+    "size_bytes": 184,
+    "sha256": "a6cdd31190721f471eadf9ef14d085ef1b74d5c1c148462c4352e6c3b71d6d8a"
+  },
+  {
+    "path": "output/ui/wireframe_5_halaman_edubalance.png",
+    "size_bytes": 355598,
+    "sha256": "a9943f0a58f16262cc76dfb09cde3785400531cc9f2264f579dc1c64c62fb923"
+  },
+  {
+    "path": "reports/column_profile.csv",
+    "size_bytes": 1225,
+    "sha256": "17baf90ef2a6d7a12240b445e4721bd42e6d853fc1e3971e61810478efddea68"
+  },
+  {
+    "path": "reports/dataset_audit.md",
+    "size_bytes": 4088,
+    "sha256": "0ec97d461293997495512e028d68d2c76c5a8956899f57f7bf2d14af66b9e066"
+  },
+  {
+    "path": "reports/june_2022_student_count_review.csv",
+    "size_bytes": 1314,
+    "sha256": "ea327615d1cb53e62f0ee62c993e6d1949b1f6ed619888de3e85737e152c3724"
+  },
+  {
+    "path": "reports/period_coverage.csv",
+    "size_bytes": 1083,
+    "sha256": "1498c068046444255fb80bf899ed95c51582ba829abf0dc03942bc4f830f8de4"
+  },
+  {
+    "path": "reports/quality_issues.csv",
+    "size_bytes": 922,
+    "sha256": "7fe496a6e5673c60b5fa888f9ae3c3963453bccc23b32caf5240015c454f500c"
+  },
+  {
+    "path": "requirements.txt",
+    "size_bytes": 116,
+    "sha256": "37093fa28875e80ae560d20690746a4798fc98cbfb5a68dc8f9fac815bbdf1e3"
+  },
+  {
+    "path": "requirements_notebook.txt",
+    "size_bytes": 157,
+    "sha256": "800b93239f1507169fa23e305753e3c451c7c78afea97fc1c1bc130ff3f3974c"
+  },
+  {
+    "path": "requirements_stupen2.txt",
+    "size_bytes": 217,
+    "sha256": "0f1ec79d69cf9212a77d6c71a23e7173f3596ddf7efec2d642300577dabe6739"
+  },
+  {
+    "path": "src/audit_dataset.py",
+    "size_bytes": 5287,
+    "sha256": "e2a2befac07e930d3a79ce313941b201ef0cbf8c94fd95e016d573d5fd66a0ea"
+  }
+]

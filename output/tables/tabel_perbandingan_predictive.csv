@@ -1,0 +1,6 @@
+,validation,validation,validation,validation,test,test,test,test,peringkat,peringkat
+,MAE,RMSE,R2,sMAPE (%),MAE,RMSE,R2,sMAPE (%),RMSE validation,RMSE test
+model,,,,,,,,,,
+Linear Regression,2.6795,3.7656,0.1877,16.5976,0.9691,1.4476,0.8855,8.6025,3,3
+Random Forest,2.2166,3.2866,0.3812,12.7216,0.696,1.1302,0.9302,5.6194,1,2
+XGBoost,2.1591,3.4234,0.3286,12.118,0.6717,1.0285,0.9422,5.5106,2,1

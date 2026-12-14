@@ -1,0 +1,11 @@
+cakupan,nama_filter,tipe_kontrol,opsi,halaman,catatan
+Global,Jenjang pendidikan,Multiselect,"SD, SMP, MI, MTs","Dashboard, Analisis, Clustering, Prediksi",Filter konteks jenjang; model hanya menampilkan dimensi yang tersedia pada output. Rasio gabungan dihitung dari total murid/total guru.
+Global,Rentang periode,Date range,Januari 2022–Oktober 2026 (data hasil cleaning),"Dashboard, Analisis, Clustering, Prediksi",Membatasi konteks data sumber; snapshot clustering dan periode target prediksi mengikuti output model. Tanggal hilang tidak dianggap nol; nilai imputasi tetap ditandai.
+Global,Kecamatan,Multiselect,31 kecamatan,"Dashboard, Analisis, Clustering, Prediksi",Default semua kecamatan dan dapat dicari; pilihan diterapkan ke output model yang memiliki kecamatan terkait.
+Analisis,Indikator,Selectbox,"Rasio, sekolah, murid, guru",Analisis,Satuan grafik dan label harus mengikuti indikator.
+Clustering,Cluster,Multiselect,Label cluster dari hasil K-Means,Clustering,Pilihan hanya muncul jika file hasil cluster tersedia.
+Clustering,Snapshot,Selectbox,Snapshot yang disediakan model,Clustering,Gunakan snapshot yang sama dengan saat model dilatih.
+Prediksi,Kecamatan dan jenjang,Selectbox,Satu kecamatan dan satu jenjang,Prediksi,Opsi dibatasi ke kecamatan dan jenjang yang tersedia pada file hasil model.
+Prediksi,Model,Selectbox,Model yang tersedia pada output,Prediksi,Tampilkan model yang benar-benar dievaluasi.
+Peta,Basemap,Radio,OpenStreetMap / Batas wilayah saja,Dashboard dan Analisis,OSM tanpa API key dengan atribusi; opsi batas wilayah saja menghindari tile eksternal.
+Tentang,Tidak ada,-,-,Tentang,Halaman informasi tidak memerlukan filter statistik.

@@ -1,0 +1,19 @@
+halaman,nama_visual,jenis,variabel_isi,tujuan,prioritas
+Dashboard,Kartu KPI,Metric cards,"Sekolah, murid, guru, rasio tertimbang",Ringkasan pada periode terbaru,Tinggi
+Dashboard,Tren rasio,Line chart,Periode x rasio; warna per jenjang,Melihat arah perubahan rasio,Tinggi
+Dashboard,Top kecamatan,Horizontal bar,Top 5/10 kecamatan menurut rasio,Menyorot wilayah dengan rasio relatif tinggi,Tinggi
+Dashboard,Peta rasio,Choropleth,Polygon kecamatan diwarnai rasio,Melihat pola spasial ketimpangan,Tinggi
+Analisis,Tren indikator,Line chart,"Murid, guru, sekolah, rasio per bulan",Membaca perubahan indikator,Tinggi
+Analisis,Distribusi rasio,Boxplot,Rasio per jenjang antar kecamatan,"Melihat median, sebaran, dan pencilan",Tinggi
+Analisis,Heatmap kecamatan x jenjang,Heatmap,Kecamatan x jenjang; warna rasio,Membandingkan antarwilayah dan jenjang,Tinggi
+Analisis,Ranking kecamatan,Horizontal bar,Rasio tertimbang per kecamatan,Membandingkan wilayah,Tinggi
+Analisis,Hubungan murid-guru,Scatter plot,Murid vs guru per kecamatan,Melihat hubungan dua indikator,Sedang
+Analisis,Tabel detail,Data table,"Sekolah, murid, guru, rasio dan periode",Menyediakan nilai rinci,Tinggi
+Clustering,Sebaran cluster,Scatter PCA 2D,"PC1, PC2; warna cluster",Melihat pemisahan kelompok,Tinggi
+Clustering,Ukuran cluster,Bar chart,Cluster x jumlah kecamatan,Mengetahui komposisi cluster,Tinggi
+Clustering,Profil cluster,Heatmap / grouped bar,Rata-rata indikator per cluster,Menjelaskan karakteristik cluster,Tinggi
+Clustering,Anggota cluster,Tabel,Kecamatan dan label cluster,Melihat anggota setiap kelompok,Tinggi
+Prediksi,Aktual vs prediksi,Line chart,"Periode target, aktual, prediksi",Memeriksa hasil prediksi,Tinggi
+Prediksi,Perbandingan model,Bar chart + tabel,Model x MAE/RMSE/sMAPE,Membandingkan performa,Tinggi
+Prediksi,Residual,Histogram,Aktual - prediksi,Memeriksa pola kesalahan,Sedang
+Tentang,Alur metodologi,Diagram alir,Data → cleaning → EDA → model → aplikasi,Menjelaskan tahapan proyek,Sedang

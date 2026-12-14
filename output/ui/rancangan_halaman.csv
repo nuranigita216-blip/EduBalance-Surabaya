@@ -1,0 +1,6 @@
+halaman,tujuan,komponen_utama,filter,ketergantungan
+Dashboard,Ringkasan kondisi pendidikan,"Kartu KPI, tren rasio, ranking kecamatan, peta choropleth","Jenjang, periode, kecamatan",Data long dan geometri kecamatan
+Analisis,Eksplorasi EDA dan perbandingan wilayah,"Tren murid/guru/sekolah/rasio, boxplot, heatmap, ranking, tabel","Jenjang, periode, kecamatan, indikator",Data long dan agregasi EDA
+Clustering,Menampilkan kelompok kecamatan dari K-Means,"Jumlah cluster, scatter PCA, profil cluster, anggota cluster","Snapshot, jenjang (jika model mendukung), cluster",Output K-Means dan profil dari anggota pemodelan
+Prediksi,Menampilkan rasio periode mendatang dan kinerja model,"Aktual vs prediksi, nilai prediksi, MAE/RMSE/sMAPE","Kecamatan, jenjang, model, periode target",Output prediksi dan evaluasi model
+Tentang,"Menjelaskan tujuan, sumber, metode, dan keterbatasan","Deskripsi proyek, cakupan data, metodologi, sumber",Tidak ada filter analitik,Metadata proyek dan dokumentasi

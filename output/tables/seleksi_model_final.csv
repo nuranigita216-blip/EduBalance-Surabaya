@@ -1,0 +1,4 @@
+kelompok,model,peringkat_dalam_kelompok,ringkasan_evaluasi_kelompoknya,alasan_dipilih
+Clustering,Agglomerative Clustering,1,Silhouette 0.206 | Davies-Bouldin 1.434 | cluster terkecil 5 kecamatan | stabilitas antar-seed (ARI) 1.000,Peringkat 1 di kelompok clustering pada k = 3: Silhouette tertinggi di antara model yang memenuhi ukuran cluster minimum (3 kecamatan). Labelnya menjadi fitur `cluster` pada model predictive.
+Predictive,XGBoost,1,"RMSE test 1.0285 | MAE test 0.6717 | R2 test 0.9422 | peringkat RMSE validation 2, test 1","Peringkat 1 di kelompok predictive: RMSE test terkecil, peringkat validation dan test berbeda (kurang konsisten)."
+Clustering,K-Means,2,Silhouette 0.195 | Davies-Bouldin 1.478 | cluster terkecil 5 kecamatan | stabilitas antar-seed (ARI) 1.000,"Peringkat 2 di kelompok clustering; Silhouette berada dalam 0.02 dari model terbaik dan memenuhi ukuran cluster minimum, sehingga menjadi pembanding yang layak."
