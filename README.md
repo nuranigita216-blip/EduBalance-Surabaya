@@ -52,18 +52,6 @@ GeoJSON batas kecamatan sudah disertakan di `data/geospatial/surabaya_kecamatan.
 
 Basemap dapat dipilih antara OpenStreetMap (tanpa API key, dengan atribusi) dan **Batas wilayah saja** (tanpa tile eksternal). Atribusi `© OpenStreetMap contributors` tetap wajib ditampilkan ketika OSM dipakai. Notebook desain juga menghasilkan `peta_preview_tanpa_tile.png`, pratinjau statis dari polygon GeoJSON tanpa tile pihak ketiga. Lihat `data/geospatial/SUMBER_PETA.md` dan kebijakan tile OSM: https://operations.osmfoundation.org/policies/tiles/.
 
-## Integrasi hasil clustering dan prediksi
-
-ZIP sumber yang diperiksa belum memuat output K-Means atau file prediksi final. Pada lembar pembagian tugas, pekerjaan modelling tahap 3 masih berstatus Belum. Karena itu halaman Clustering dan Prediksi sudah disiapkan untuk membaca output model, tetapi tidak menampilkan angka contoh yang seolah-olah hasil final.
-
-Skema file dan kolom wajib ada di:
-
-- `output/clustering/README.md`
-- `output/predictions/README.md`
-- `docs/INTEGRASI_MODEL.md`
-
-Setelah output dari anggota pemodelan tersedia, letakkan file pada folder yang sesuai lalu restart/rerun aplikasi.
-
 ## Catatan penggunaan sumber
 
 Sumber dataset mentah berasal dari Satu Data Surabaya / Dinas Pendidikan Kota Surabaya. Sebelum repository dijadikan publik, pastikan lisensi/ketentuan redistribusi dataset dan geometri wilayah mengizinkan file tersebut dipublikasikan. Untuk sumber peta, cantumkan layer BIG; untuk basemap, pertahankan atribusi OpenStreetMap.
