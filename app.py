@@ -1,13 +1,5 @@
 from __future__ import annotations
 
-"""EduBalance Surabaya — Streamlit application.
-
-The application consumes the cleaned long-format CSV and validated district
-GeoJSON included in this project. Clustering and prediction pages read model
-outputs produced by the responsible modelling notebooks; they never invent
-labels, predictions, or evaluation metrics.
-"""
-
 import json
 import re
 from pathlib import Path
