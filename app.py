@@ -1355,13 +1355,6 @@ def render_about(data: pd.DataFrame | None) -> None:
         "skor test lebih baik, tetapi hasil test tidak digunakan untuk menentukan model utama "
         "agar data test tetap menjadi evaluasi akhir yang independen."
     )
-    st.markdown("#### Cara kerja prediksi baru")
-    st.write(
-        "Halaman Prediksi menyediakan dua keluaran yang berbeda: backtesting historis "
-        "dan inference enam bulan ke depan dari observasi terakhir yang tersedia. "
-        "Inference memuat artefak `.joblib`, menggunakan fitur lag/rolling, dummy jenjang, "
-        "dan label cluster yang konsisten dengan notebook."
-    )
     st.markdown("#### Keterbatasan prediksi")
     st.write(
         "Prediksi dibuat enam bulan dari observasi non-imputasi terakhir pada dataset; "
